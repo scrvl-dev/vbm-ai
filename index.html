@@ -205,8 +205,12 @@ h2 .tl{color:var(--emerald)}
 .ind-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad);opacity:0;transition:opacity .2s}
 .ind-card:hover,.ind-card.active{border-color:var(--indigo);background:var(--white);box-shadow:0 4px 20px rgba(79,70,229,0.1)}
 .ind-card:hover::before,.ind-card.active::before{opacity:1}
+a.ind-card{text-decoration:none;cursor:pointer}
+a.ind-card .ind-arr{display:inline-flex;align-items:center;gap:4px;font-family:var(--fm);font-size:.62rem;font-weight:500;color:var(--indigo);opacity:0;transform:translateX(-6px);transition:opacity .2s,transform .2s;letter-spacing:.06em;text-transform:uppercase;margin-top:8px}
+a.ind-card:hover .ind-arr{opacity:1;transform:translateX(0)}
+a.ind-card:hover h3{color:var(--indigo)}
 .ind-card-ico{font-size:2rem;margin-bottom:12px;display:block}
-.ind-card h3{font-family:var(--f);font-weight:700;font-size:1rem;color:var(--ink);margin-bottom:6px;letter-spacing:-.01em}
+.ind-card h3{font-family:var(--f);font-weight:700;font-size:1rem;color:var(--ink);margin-bottom:6px;letter-spacing:-.01em;transition:color .15s}
 .ind-card p{font-size:.8rem;color:var(--muted);line-height:1.6}
 .ind-card .ind-live{
   display:inline-flex;align-items:center;gap:4px;margin-top:10px;
@@ -533,60 +537,69 @@ footer{background:#06080F;padding:52px 5% 30px;border-top:1px solid rgba(255,255
       <p class="sub">VBM-AI is not a generic tool. Every deployment is configured specifically for your industry — your terminology, your workflows, your customers.</p>
     </div>
     <div class="ind-grid reveal">
-      <div class="ind-card">
+      <a class="ind-card" href="/real-estate/">
         <span class="ind-card-ico">🏠</span>
         <h3>Real Estate & Lettings</h3>
         <p>Handles viewing requests, tenant enquiries, landlord calls and maintenance coordination — all automatically. Never miss a potential buyer or tenant again.</p>
         <div class="ind-live live">Live Now</div>
-      </div>
-      <div class="ind-card">
+        <div class="ind-arr">Explore Real Estate →</div>
+      </a>
+      <a class="ind-card" href="/barbershop/">
         <span class="ind-card-ico">✂️</span>
         <h3>Barbershops & Salons</h3>
         <p>Books appointments, handles reschedules and sends reminders automatically. Your chair stays full without you touching the phone between cuts.</p>
         <div class="ind-live live">Live Now</div>
-      </div>
-      <div class="ind-card">
+        <div class="ind-arr">Explore Barbershop →</div>
+      </a>
+      <a class="ind-card" href="/nail-salon/">
         <span class="ind-card-ico">💅</span>
         <h3>Nail Salons & Beauty</h3>
         <p>Manages bookings, service enquiries and cancellations around the clock. Clients book even when you're with another client — no missed revenue.</p>
         <div class="ind-live live">Live Now</div>
-      </div>
-      <div class="ind-card">
+        <div class="ind-arr">Explore Nail Salon →</div>
+      </a>
+      <a class="ind-card" href="/plumbing/">
         <span class="ind-card-ico">🔧</span>
         <h3>Plumbing & Trades</h3>
         <p>Answers emergency callouts, qualifies jobs, books into your diary and sends confirmations — while you're on site with both hands on the tools.</p>
         <div class="ind-live live">Live Now</div>
-      </div>
-      <div class="ind-card">
+        <div class="ind-arr">Explore Plumbing →</div>
+      </a>
+      <a class="ind-card" href="/law-office/">
         <span class="ind-card-ico">⚖️</span>
         <h3>Law Offices</h3>
         <p>Handles initial enquiries, captures client details and schedules consultations. Filters and qualifies matters so your lawyers only deal with real cases.</p>
         <div class="ind-live live">Live Now</div>
-      </div>
-      <div class="ind-card">
+        <div class="ind-arr">Explore Law Office →</div>
+      </a>
+      <a class="ind-card" href="/medical/">
         <span class="ind-card-ico">🏥</span>
         <h3>Medical & Healthcare</h3>
         <p>Manages appointment bookings, prescription requests and patient triage. Frees your reception team to focus on the patients in front of them.</p>
         <div class="ind-live live">Live Now</div>
-      </div>
-      <div class="ind-card">
+        <div class="ind-arr">Explore Medical →</div>
+      </a>
+      <a class="ind-card" href="/car-dealerships/">
         <span class="ind-card-ico">🚗</span>
         <h3>Car Dealerships & Garages</h3>
         <p>Books test drives, service appointments and MOTs automatically. Handles parts enquiries and captures sales leads 24 hours a day.</p>
         <div class="ind-live soon">Coming Q3 2026</div>
-      </div>
-      <div class="ind-card">
+        <div class="ind-arr">Notify me →</div>
+      </a>
+      <a class="ind-card" href="/restaurants/">
         <span class="ind-card-ico">🍽️</span>
         <h3>Restaurants & Hospitality</h3>
         <p>Takes table reservations, handles large-group bookings and manages dietary requirement enquiries without tying up your front-of-house team.</p>
         <div class="ind-live soon">Coming Q3 2026</div>
-      </div>
-      <div class="ind-card">
+        <div class="ind-arr">Notify me →</div>
+      </a>
+      <a class="ind-card" href="/gyms/">
         <span class="ind-card-ico">🏋️</span>
         <h3>Gyms & Fitness Studios</h3>
         <p>Books classes, handles membership enquiries and manages personal training sessions. Keeps your studio running while you focus on coaching.</p>
         <div class="ind-live soon">Coming Q3 2026</div>
-      </div>
+        <div class="ind-arr">Notify me →</div>
+      </a>
       <!-- MORE INDUSTRIES -->
       <div class="ind-more">
         <p>We are <strong>implementing across new industries every quarter</strong>. If you have a specific sector you need VBM-AI in — we want to hear from you. We have successfully deployed into every type of service business and can configure to your exact workflow.</p>
@@ -909,10 +922,10 @@ footer{background:#06080F;padding:52px 5% 30px;border-top:1px solid rgba(255,255
     </div>
     <div class="footer-col">
       <h4>Industries</h4>
-      <a href="#industries">Real Estate</a>
-      <a href="#industries">Barbershops</a>
-      <a href="#industries">Medical</a>
-      <a href="#industries">Law Offices</a>
+      <a href="/real-estate/">Real Estate</a>
+      <a href="/barbershop/">Barbershops</a>
+      <a href="/medical/">Medical</a>
+      <a href="/law-office/">Law Offices</a>
       <a href="#industries">All Industries</a>
     </div>
     <div class="footer-col">
