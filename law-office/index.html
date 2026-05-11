@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Law Offices & Legal — VBM-AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+:root{--ink:#0B0F1A;--ink2:#1E293B;--ink3:#334155;--muted:#64748B;--muted2:#94A3B8;--canvas:#FAFAF8;--canvas2:#F1F5F9;--white:#FFFFFF;--border:#E2E8F0;--border2:#CBD5E1;--indigo:#4F46E5;--indigo2:#6366F1;--indigo3:#818CF8;--indigo-lt:#EEF2FF;--indigo-lt2:#E0E7FF;--emerald:#059669;--emerald-lt:#D1FAE5;--amber:#D97706;--amber-lt:#FEF3C7;--grad:linear-gradient(135deg,#4F46E5,#7C3AED);--f:'Bricolage Grotesque',sans-serif;--fb:'Inter',sans-serif;--fm:'JetBrains Mono',monospace}
+body{font-family:var(--fb);background:var(--canvas);color:var(--ink);overflow-x:hidden;line-height:1.6}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:rgba(250,250,248,.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.logo{font-family:var(--f);font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:-.02em;text-decoration:none}.logo .lo{color:var(--indigo)}.logo .sep{color:var(--muted2);font-weight:300;margin:0 2px}
+.nav-links{display:flex;align-items:center;gap:18px}.nav-links a{font-size:.81rem;font-weight:500;color:var(--muted);text-decoration:none;transition:color .15s}.nav-links a:hover,.nav-links a.active{color:var(--ink)}
+.nav-cta{background:var(--ink);color:#fff;padding:8px 18px;border-radius:8px;font-size:.82rem;font-weight:600;text-decoration:none;transition:all .15s}.nav-cta:hover{background:var(--indigo)}
+.hero{padding:104px 5% 68px;background:var(--white);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
+.hero-glow{position:absolute;top:-200px;right:-100px;width:550px;height:550px;border-radius:50%;background:radial-gradient(circle,rgba(79,70,229,.07) 0%,transparent 65%);pointer-events:none}
+.hero-inner{max-width:860px;margin:0 auto;position:relative;z-index:1}
+.hero-back{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;color:var(--muted);text-decoration:none;margin-bottom:18px;transition:color .15s}.hero-back:hover{color:var(--indigo)}
+.hero-tag{display:inline-flex;align-items:center;gap:7px;background:var(--indigo-lt);border:1px solid var(--indigo-lt2);color:var(--indigo);font-family:var(--fm);font-size:.67rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:100px;margin-bottom:18px}
+.tag-dot{width:5px;height:5px;border-radius:50%;background:var(--indigo);animation:blink 1.4s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.hero h1{font-family:var(--f);font-size:clamp(2.2rem,4vw,3.6rem);font-weight:800;line-height:1.06;letter-spacing:-.03em;color:var(--ink);margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--indigo)}
+.hero-sub{font-size:1rem;color:var(--muted);line-height:1.75;max-width:580px;margin-bottom:28px}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn-dark{background:var(--ink);color:#fff;padding:12px 24px;border-radius:8px;font-size:.88rem;font-weight:600;text-decoration:none;transition:all .2s;display:inline-block}.btn-dark:hover{background:var(--indigo);transform:translateY(-1px)}
+.btn-outline{background:transparent;color:var(--ink);padding:11px 20px;border-radius:8px;border:1.5px solid var(--border2);font-size:.88rem;font-weight:500;text-decoration:none;transition:all .2s;display:inline-block}.btn-outline:hover{border-color:var(--indigo);color:var(--indigo)}
+.proof-strip{background:var(--canvas2);border-bottom:1px solid var(--border);padding:15px 5%;display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap}
+.ps-item{display:flex;align-items:center;gap:8px;font-size:.81rem;color:var(--muted);padding:6px 20px;border-right:1px solid var(--border)}.ps-item:last-child{border-right:none}.ps-item strong{color:var(--ink)}
+section{padding:76px 5%}
+.wrap{max-width:1000px;margin:0 auto}
+.stag{display:inline-block;font-family:var(--fm);font-size:.65rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--indigo);background:var(--indigo-lt);border:1px solid var(--indigo-lt2);padding:4px 11px;border-radius:100px;margin-bottom:13px}
+h2{font-family:var(--f);font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.025em;line-height:1.09;color:var(--ink);margin-bottom:13px}
+h2 em{font-style:normal;color:var(--indigo)}h2 .tl{color:var(--emerald)}
+.sub{font-size:.95rem;color:var(--muted);max-width:520px;line-height:1.75;margin-bottom:40px}
+.center{text-align:center}.center .sub{margin:0 auto 40px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}.reveal.in{opacity:1;transform:translateY(0)}
+.handles-sec{background:var(--white)}
+.handles-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.handle-item{background:var(--canvas);border:1px solid var(--border);border-radius:10px;padding:16px 18px;display:flex;align-items:flex-start;gap:11px;transition:border-color .2s}.handle-item:hover{border-color:rgba(79,70,229,.3)}
+.hi-ico{font-size:1.2rem;flex-shrink:0;margin-top:2px}
+.hi-body h4{font-family:var(--f);font-weight:700;font-size:.86rem;color:var(--ink);margin-bottom:3px}.hi-body p{font-size:.76rem;color:var(--muted);line-height:1.55}
+.how-sec{background:var(--canvas2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:14px;overflow:hidden}
+.step-box{background:var(--white);padding:28px 24px;transition:background .2s;position:relative}.step-box:hover{background:var(--canvas)}
+.step-box::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad);opacity:0;transition:opacity .2s}.step-box:hover::before{opacity:1}
+.step-n{font-family:var(--fm);font-size:.66rem;font-weight:500;color:var(--muted2);letter-spacing:.12em;text-transform:uppercase;margin-bottom:11px}
+.step-ico{font-size:1.9rem;margin-bottom:11px;display:block}
+.step-box h3{font-family:var(--f);font-weight:700;font-size:.97rem;color:var(--ink);margin-bottom:7px;letter-spacing:-.01em}.step-box p{font-size:.81rem;color:var(--muted);line-height:1.65}
+.feat-sec{background:var(--white)}
+.feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.feat-card{background:var(--canvas);border:1px solid var(--border);border-radius:13px;padding:24px;transition:all .2s}.feat-card:hover{box-shadow:0 5px 24px rgba(0,0,0,.07);border-color:var(--border2)}
+.feat-card.dark{background:var(--ink);border-color:transparent}.feat-card.dark:hover{box-shadow:0 5px 24px rgba(0,0,0,.18)}
+.feat-ico{font-size:1.7rem;margin-bottom:12px;display:block}
+.feat-card h3{font-family:var(--f);font-weight:700;font-size:.96rem;color:var(--ink);margin-bottom:7px;letter-spacing:-.01em}.feat-card.dark h3{color:#fff}
+.feat-card p{font-size:.81rem;color:var(--muted);line-height:1.65}.feat-card.dark p{color:rgba(255,255,255,.55)}
+.feat-tag{display:inline-block;margin-top:9px;font-family:var(--fm);font-size:.58rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:100px;background:var(--indigo-lt);border:1px solid var(--indigo-lt2);color:var(--indigo)}.feat-card.dark .feat-tag{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.14);color:rgba(255,255,255,.6)}
+.demo-sec{background:linear-gradient(135deg,var(--ink) 0%,#0F1729 100%);color:#fff;border-top:1px solid rgba(255,255,255,.06)}
+.demo-inner{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.demo-stag{display:inline-block;font-family:var(--fm);font-size:.65rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--indigo3);background:rgba(79,70,229,.15);border:1px solid rgba(79,70,229,.3);padding:4px 11px;border-radius:100px;margin-bottom:13px}
+.demo-sec h2{color:#fff;margin-bottom:12px}.demo-sec h2 em{color:var(--indigo3)}
+.demo-sec .sub{color:rgba(255,255,255,.5);margin-bottom:22px}
+.btn-light{background:#fff;color:var(--ink);padding:12px 26px;border-radius:8px;font-size:.88rem;font-weight:700;text-decoration:none;transition:all .2s;display:inline-block}.btn-light:hover{background:var(--indigo);color:#fff}
+.demo-phone{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;overflow:hidden;position:relative}
+.demo-phone::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(79,70,229,.6),transparent)}
+.dp-top{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.08);padding:10px 14px;display:flex;align-items:center;gap:6px}
+.dpd{width:8px;height:8px;border-radius:50%}.dpd-r{background:#FF5F57}.dpd-y{background:#FFBD2E}.dpd-g{background:#28CA41}
+.dp-lbl{margin-left:auto;font-family:var(--fm);font-size:.58rem;color:rgba(255,255,255,.3)}
+.dp-body{padding:16px}
+.dp-header{text-align:center;padding:12px 0 10px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:11px}
+.dp-ring{width:46px;height:46px;border-radius:50%;background:var(--grad);margin:0 auto 7px;display:flex;align-items:center;justify-content:center;font-size:18px;position:relative;animation:dp-pulse 2.5s infinite}
+.dp-ring::before,.dp-ring::after{content:'';position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(79,70,229,.3);animation:dp-out 2.5s infinite}.dp-ring::after{animation-delay:.6s}
+@keyframes dp-pulse{0%,100%{box-shadow:0 0 0 rgba(79,70,229,.4)}50%{box-shadow:0 0 14px rgba(79,70,229,.25)}}
+@keyframes dp-out{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.8);opacity:0}}
+.dp-callname{font-family:var(--f);font-weight:700;font-size:.8rem;color:#fff;margin-bottom:3px}
+.dp-tag2{font-size:.6rem;color:rgba(255,255,255,.35);font-family:var(--fm)}
+.dp-convo{display:flex;flex-direction:column;gap:7px;margin-bottom:11px}
+.dp-msg{max-width:88%;padding:7px 10px;border-radius:10px;font-size:.7rem;line-height:1.5}
+.dp-msg.ai{background:rgba(79,70,229,.15);border:1px solid rgba(79,70,229,.2);color:rgba(255,255,255,.85);align-self:flex-start;border-radius:2px 10px 10px 10px}
+.dp-msg.caller{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.6);align-self:flex-end;border-radius:10px 2px 10px 10px}
+.dp-who{font-family:var(--fm);font-size:.53rem;color:rgba(255,255,255,.3);margin-bottom:1px}
+.dp-cta{display:block;width:100%;padding:10px;background:var(--grad);color:#fff;font-family:var(--fb);font-size:.82rem;font-weight:600;border:none;border-radius:7px;cursor:pointer;text-decoration:none;text-align:center;transition:opacity .15s}.dp-cta:hover{opacity:.88}
+.int-sec{background:var(--canvas2);border-top:1px solid var(--border)}
+.int-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.int-card{background:var(--white);border:1px solid var(--border);border-radius:11px;padding:18px;transition:border-color .2s,box-shadow .2s}.int-card:hover{border-color:rgba(79,70,229,.25);box-shadow:0 3px 14px rgba(79,70,229,.07)}
+.int-ico{font-size:1.4rem;margin-bottom:8px;display:block}
+.int-card h4{font-family:var(--f);font-weight:700;font-size:.86rem;color:var(--ink);margin-bottom:4px}.int-card p{font-size:.76rem;color:var(--muted);line-height:1.6}
+.testi-sec{background:var(--white);border-top:1px solid var(--border)}
+.testi-card{background:var(--canvas);border:1px solid var(--border);border-radius:14px;padding:26px;max-width:620px;margin:0 auto}
+.testi-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:12px}
+.testi-ico{width:40px;height:40px;border-radius:9px;background:var(--indigo-lt);display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+.testi-stars{color:#F59E0B;font-size:.8rem;letter-spacing:2px}
+.testi-card p{font-size:.88rem;color:var(--ink3);line-height:1.75;margin-bottom:14px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:9px;border-top:1px solid var(--border);padding-top:12px}
+.testi-av{width:32px;height:32px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-family:var(--f);font-weight:700;font-size:.72rem;color:#fff;flex-shrink:0}
+.testi-name{font-family:var(--f);font-size:.82rem;font-weight:700;color:var(--ink)}.testi-role{font-size:.72rem;color:var(--muted)}
+.faq-sec{background:var(--canvas2);border-top:1px solid var(--border)}
+.faq-list{max-width:680px;margin:40px auto 0}
+details.faq{background:var(--white);border:1.5px solid var(--border);border-radius:9px;margin-bottom:7px;overflow:hidden;list-style:none;transition:border-color .2s,box-shadow .2s}
+details.faq[open]{border-color:rgba(79,70,229,.3);box-shadow:0 3px 16px rgba(79,70,229,.08)}
+details.faq summary{list-style:none}details.faq summary::-webkit-details-marker{display:none}
+.fq{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 17px;cursor:pointer;font-family:var(--f);font-size:.87rem;font-weight:600;color:var(--ink);outline:none;user-select:none;-webkit-tap-highlight-color:transparent}
+details.faq[open] .fq{color:var(--indigo)}
+.fq-plus{width:23px;height:23px;border-radius:50%;border:1.5px solid var(--border2);display:flex;align-items:center;justify-content:center;color:var(--indigo);font-size:.88rem;flex-shrink:0;transition:transform .25s,background .2s}
+details.faq[open] .fq-plus{transform:rotate(45deg);background:var(--indigo-lt);border-color:var(--indigo-lt2)}
+.fa{padding:0 17px 14px}.fa p{font-size:.84rem;color:var(--muted);line-height:1.75;border-top:1px solid var(--border);padding-top:11px;margin:0}.fa p strong{color:var(--ink)}
+.final-sec{background:var(--ink);padding:88px 5%;text-align:center;position:relative;overflow:hidden}
+.final-sec::before{content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(79,70,229,.18) 0%,transparent 65%);pointer-events:none}
+.final-inner{max-width:600px;margin:0 auto;position:relative;z-index:1}
+.final-sec h2{color:#fff;font-size:clamp(1.9rem,3.8vw,3rem);margin-bottom:14px}.final-sec h2 em{color:var(--indigo3)}
+.final-sec p{font-size:.97rem;color:rgba(255,255,255,.5);margin-bottom:28px;line-height:1.7}
+.final-btns{display:flex;gap:11px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+.btn-ghost-w{background:rgba(255,255,255,.08);color:rgba(255,255,255,.7);padding:11px 20px;border-radius:8px;border:1px solid rgba(255,255,255,.15);font-size:.88rem;font-weight:500;text-decoration:none;transition:all .2s;display:inline-block}.btn-ghost-w:hover{background:rgba(255,255,255,.15);color:#fff}
+.final-note{font-family:var(--fm);font-size:.66rem;color:rgba(255,255,255,.22)}
+footer{background:#060810;border-top:1px solid rgba(255,255,255,.06);padding:40px 5% 24px}
+.footer-inner{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.footer-logo{font-family:var(--f);font-weight:800;font-size:1rem;color:#fff;text-decoration:none;letter-spacing:-.02em}.footer-logo .lo{color:var(--indigo2)}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap}.footer-links a{font-size:.8rem;color:rgba(255,255,255,.35);text-decoration:none;transition:color .12s}.footer-links a:hover{color:rgba(255,255,255,.7)}
+.footer-copy{font-size:.76rem;color:rgba(255,255,255,.2);width:100%;border-top:1px solid rgba(255,255,255,.06);padding-top:20px;margin-top:10px}
+.ind-nav{background:var(--canvas2);border-bottom:1px solid var(--border);padding:12px 5%;overflow-x:auto;white-space:nowrap}
+.ind-nav-inner{max-width:1000px;margin:0 auto;display:flex;gap:8px;align-items:center}
+.ind-nav-lbl{font-family:var(--fm);font-size:.6rem;color:var(--muted2);text-transform:uppercase;letter-spacing:.1em;margin-right:4px;flex-shrink:0}
+.ind-pill{font-size:.78rem;font-weight:500;padding:5px 13px;border-radius:100px;border:1px solid var(--border);color:var(--muted);text-decoration:none;transition:all .15s;white-space:nowrap}.ind-pill:hover{border-color:var(--indigo);color:var(--indigo)}.ind-pill.active{background:var(--indigo);border-color:var(--indigo);color:#fff}
+@media(max-width:768px){.nav-links{display:none}.demo-inner,.feat-grid{grid-template-columns:1fr}.steps-grid{grid-template-columns:1fr}.int-grid{grid-template-columns:1fr 1fr}.handles-grid{grid-template-columns:1fr}.hero-btns{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="/" class="logo">VBM<span class="sep">—</span><span class="lo">AI</span></a>
+  <div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/real-estate/">Real Estate</a>
+    <a href="/barbershop/">Barbershop</a>
+    <a href="/nail-salon/">Nail Salon</a>
+    <a href="/medical/">Medical</a>
+    <a href="/law-office/">Law Office</a>
+    <a href="/plumbing/">Plumbing</a>
+  </div>
+  <a href="/#contact" class="nav-cta">Book a Call →</a>
+</nav>
+<div class="ind-nav"><div class="ind-nav-inner"><span class="ind-nav-lbl">Industries</span>
+    <a href="/real-estate/" class="ind-pill ">🏠 Real Estate</a>
+    <a href="/barbershop/" class="ind-pill ">✂️ Barbershop</a>
+    <a href="/nail-salon/" class="ind-pill ">💅 Nail Salon</a>
+    <a href="/medical/" class="ind-pill ">🏥 Medical</a>
+    <a href="/law-office/" class="ind-pill active">⚖️ Law Office</a>
+    <a href="/plumbing/" class="ind-pill ">🔧 Plumbing</a>
+    <a href="/car-dealerships/" class="ind-pill ">🚗 Car Dealerships</a>
+    <a href="/restaurants/" class="ind-pill ">🍽️ Restaurants</a>
+    <a href="/gyms/" class="ind-pill ">🏋️ Gyms</a>
+  </div></div>
+
+<section class="hero"><div class="hero-glow"></div><div class="hero-inner">
+  <a href="/" class="hero-back">← Back to VBM-AI</a>
+  <div class="hero-tag"><div class="tag-dot"></div> Law Offices & Legal</div>
+  <h1>Your lawyers focus<br><em>on the law.</em></h1>
+  <p class="hero-sub">VBM-AI handles every initial enquiry, captures matter details, qualifies potential clients and schedules consultations — so your fee-earners only speak to properly qualified clients.</p>
+  <div class="hero-btns"><a href="/#contact" class="btn-dark">📞 Book a Free Discovery Call</a><a href="#demo" class="btn-outline">See the Demo ↓</a></div>
+</div></section>
+<div class="proof-strip"><div class="ps-item">⚡ <span>Answers in <strong>&lt;3s</strong></span></div><div class="ps-item">⚖️ <span><strong>Client intake</strong> automated</span></div><div class="ps-item">📋 <span><strong>Matter details</strong> captured instantly</span></div><div class="ps-item">🔒 <span><strong>GDPR</strong> compliant</span></div><div class="ps-item">✅ <span>Live in <strong>48 hours</strong></span></div></div>
+<section class="handles-sec"><div class="wrap"><div class="reveal center"><div class="stag">What VBM Handles</div><h2>Every call before the <em>lawyer needs to be involved</em></h2></div>
+<div class="handles-grid"><div class="handle-item"><div class="hi-ico">📋</div><div class="hi-body"><h4>Initial enquiry intake</h4><p>Every new client enquiry answered, matter type identified, and key details captured — before any fee-earner time is spent.</p></div></div><div class="handle-item"><div class="hi-ico">⚖️</div><div class="hi-body"><h4>Practice area qualification</h4><p>Employment, family, conveyancing, commercial, personal injury — VBM-AI identifies the matter type and routes to the right department automatically.</p></div></div><div class="handle-item"><div class="hi-ico">📅</div><div class="hi-body"><h4>Consultation scheduling</h4><p>Initial consultations booked with the appropriate solicitor based on matter type, availability and conflict-check questions required upfront.</p></div></div><div class="handle-item"><div class="hi-ico">📞</div><div class="hi-body"><h4>Existing client calls</h4><p>Clients calling for case updates or routine queries — handled and triaged without tying up your team on low-value calls.</p></div></div><div class="handle-item"><div class="hi-ico">🏢</div><div class="hi-body"><h4>Out-of-hours coverage</h4><p>Evening and weekend enquiries captured and qualified — competitors miss these clients, you don't.</p></div></div><div class="handle-item"><div class="hi-ico">📊</div><div class="hi-body"><h4>Lead qualification scoring</h4><p>Budget, urgency, matter complexity — captured upfront so fee-earners know whether an enquiry is commercially viable before the consultation.</p></div></div></div></div></section>
+<section class="how-sec"><div class="wrap"><div class="reveal center"><div class="stag">How It Works</div><h2>From enquiry to <em>consultation booked</em></h2></div>
+<div class="steps-grid"><div class="step-box"><div class="step-n">01 — Enquiry received</div><span class="step-ico">📞</span><h3>Call answered in firm name</h3><p>Every call answered within 3 seconds in your firm's name — professional, calm, authoritative. Potential clients feel they've reached a well-resourced practice.</p></div><div class="step-box"><div class="step-n">02 — Matter qualified</div><span class="step-ico">⚖️</span><h3>Practice area & details captured</h3><p>VBM-AI identifies matter type, captures key facts, asks initial conflict-check questions and assesses urgency — before any lawyer time is committed.</p></div><div class="step-box"><div class="step-n">03 — Consultation booked</div><span class="step-ico">✅</span><h3>Booked with the right solicitor</h3><p>Consultation scheduled with the appropriate fee-earner. Client gets confirmation. Solicitor receives a full matter summary before the meeting.</p></div></div></div></section>
+<section class="feat-sec"><div class="wrap"><div class="reveal center"><div class="stag">Features</div><h2>Built for <em>law firms</em></h2></div>
+<div class="feat-grid"><div class="feat-card dark"><span class="feat-ico">⚖️</span><h3>Matter Intake & Qualification</h3><p>Captures matter type, client details, urgency and initial conflict-check information before any solicitor involvement. Every instruction arrives with full context.</p><div class="feat-tag">Core</div></div><div class="feat-card "><span class="feat-ico">📅</span><h3>Consultation Scheduling</h3><p>Books initial consultations with the right fee-earner based on practice area and availability. Integrates with Outlook, Google Calendar, Clio and Leap.</p><div class="feat-tag">Core</div></div><div class="feat-card "><span class="feat-ico">🏢</span><h3>Out-of-Hours Coverage</h3><p>Evening and weekend enquiries captured and qualified — clients who call out of hours get a professional response and matter logged for first-thing follow-up.</p><div class="feat-tag">Included</div></div><div class="feat-card "><span class="feat-ico">🔒</span><h3>GDPR Compliant by Design</h3><p>All client data handled in compliance with UK GDPR and SRA data handling requirements. Data Processing Agreements provided on request.</p><div class="feat-tag">Included</div></div></div></div></section>
+<section class="demo-sec" id="demo"><div class="wrap"><div class="demo-inner">
+  <div><div class="demo-stag">Live Demo</div><h2>Hear it <em>handle a legal enquiry</em></h2><p class="sub">Professional, measured, and every relevant detail captured before a solicitor is involved.</p><a href="/#contact" class="btn-light">Book a personalised walkthrough →</a></div>
+  <div class="demo-phone">
+  <div class="dp-top"><div class="dpd dpd-r"></div><div class="dpd dpd-y"></div><div class="dpd dpd-g"></div><div class="dp-lbl">VBM-AI</div></div>
+  <div class="dp-body">
+    <div class="dp-header"><div class="dp-ring">⚖️</div><div class="dp-callname">Pinnacle Legal LLP</div><div class="dp-tag2">New client enquiry · Thu 7:12pm</div></div>
+    <div class="dp-convo"><div ><div class="dp-who" >VBM-AI</div><div class="dp-msg ai">Good evening, Pinnacle Legal. How can I direct your call today?</div></div>
+<div style="text-align:right"><div class="dp-who" style="text-align:right">Caller</div><div class="dp-msg caller">I need advice on an employment dispute — I was dismissed last week and I think it was unfair.</div></div>
+<div ><div class="dp-who" >VBM-AI</div><div class="dp-msg ai">I'm sorry to hear that — our employment team can definitely help. Can I take your name and how long you'd been employed?</div></div>
+<div style="text-align:right"><div class="dp-who" style="text-align:right">Caller</div><div class="dp-msg caller">James Parker — 6 years.</div></div>
+<div ><div class="dp-who" >VBM-AI</div><div class="dp-msg ai">Thank you James. I'll arrange for one of our employment solicitors to call you tomorrow morning. Can I take your best contact number?</div></div>
+</div>
+    <a href="/#contact" class="dp-cta">📞 Book a Live Demo</a>
+  </div>
+</div>
+</div></div></section>
+<section class="int-sec"><div class="wrap"><div class="reveal center"><div class="stag">Integrations</div><h2>Works with your <em>legal software</em></h2></div>
+<div class="int-grid"><div class="int-card"><div class="int-ico">⚖️</div><h4>Clio & LEAP</h4><p>Direct integration with Clio and LEAP — matter details and client records synced automatically from the first call.</p></div><div class="int-card"><div class="int-ico">📅</div><h4>Outlook & Google Calendar</h4><p>Consultation bookings synced to the right solicitor's calendar in real time.</p></div><div class="int-card"><div class="int-ico">📧</div><h4>Email Matter Summary</h4><p>Full intake summary emailed to the relevant fee-earner immediately after every new enquiry.</p></div><div class="int-card"><div class="int-ico">💬</div><h4>WhatsApp & SMS</h4><p>Client follow-up and confirmation messages sent automatically.</p></div><div class="int-card"><div class="int-ico">📊</div><h4>HubSpot CRM</h4><p>All new enquiries logged with full contact details, matter type and qualification status.</p></div><div class="int-card"><div class="int-ico">⚡</div><h4>Zapier</h4><p>Connect VBM-AI to any other platform in your firm's tech stack.</p></div></div></div></section>
+<section class="testi-sec"><div class="wrap"><div class="reveal center"><div class="stag">Client Results</div><h2>What law firms <em>actually say</em></h2></div>
+<div class="testi-card reveal">
+  <div class="testi-top"><div class="testi-ico">⚖️</div><div class="testi-stars">★★★★★</div></div>
+  <p>"Our solicitors were spending the first 20 minutes of every new client call just gathering basic information. VBM-AI does all of that before anyone in the firm is involved. We've reduced our intake cost significantly and fee-earners only speak to properly qualified clients."</p>
+  <div class="testi-author"><div class="testi-av">JP</div><div><div class="testi-name">James P.</div><div class="testi-role">Managing Partner, Pinnacle Legal LLP</div></div></div>
+</div></div></section>
+<section class="faq-sec"><div class="wrap"><div class="reveal center"><div class="stag">FAQ</div><h2>Law firm <em>specific answers</em></h2></div>
+<div class="faq-list reveal"><details class="faq"><summary class="fq"><span>Can it ask conflict-check questions?</span><span class="fq-plus">+</span></summary><div class="fa"><p>Yes. VBM-AI can ask specific conflict-check questions — names of parties, company names, opposing counsel — before booking a consultation. This information is passed to your conflicts team immediately.</p></div></details><details class="faq"><summary class="fq"><span>How does it handle urgent legal matters?</span><span class="fq-plus">+</span></summary><div class="fa"><p>VBM-AI identifies urgent matters — injunctions, immediate court hearings, custody emergencies — and escalates to an on-call solicitor or duty partner according to your protocol. Urgent matters are never left in a queue.</p></div></details><details class="faq"><summary class="fq"><span>Does it work for multi-practice firms?</span><span class="fq-plus">+</span></summary><div class="fa"><p>Yes. VBM-AI routes enquiries to different practice area teams — employment, family, conveyancing, commercial — based on matter type identified during the call.</p></div></details><details class="faq"><summary class="fq"><span>Is it compliant with SRA requirements?</span><span class="fq-plus">+</span></summary><div class="fa"><p>VBM-AI does not provide legal advice — it captures information and schedules consultations. All client data is handled in accordance with UK GDPR and we provide Data Processing Agreements as standard.</p></div></details></div></div></section>
+<section class="final-sec"><div class="final-inner reveal"><h2>Fee-earners focused on <em>fee-earning.</em></h2><p>Book a free call. We'll show you how VBM-AI would work in your specific practice — including conflict-check configuration and practice area routing.</p><div class="final-btns"><a href="/#contact" class="btn-light">Book My Free Discovery Call</a><a href="/" class="btn-ghost-w">← Back to VBM-AI</a></div><div class="final-note">No contract · Setup in 48 hours · GDPR compliant</div></div></section>
+<footer>
+  <div class="footer-inner">
+    <a href="/" class="footer-logo">VBM<span style="color:rgba(255,255,255,.2);margin:0 2px">—</span><span class="lo">AI</span></a>
+    <div class="footer-links">
+      <a href="/">Home</a><a href="/real-estate/">Real Estate</a><a href="/barbershop/">Barbershop</a>
+      <a href="/nail-salon/">Nail Salon</a><a href="/medical/">Medical</a>
+      <a href="/law-office/">Law Office</a><a href="/plumbing/">Plumbing</a><a href="/#contact">Book a Call</a>
+    </div>
+    <div class="footer-copy">© 2026 VBM-AI Ltd · vbm-ai.co.uk · The Virtual Business Manager for every industry.</div>
+  </div>
+</footer>
+<script>
+const ro=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ro.unobserve(x.target)}}),{threshold:.07,rootMargin:'0px 0px -24px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')),1200);
+</script>
+</body>
+</html>
